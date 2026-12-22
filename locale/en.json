@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Qoder quota auto-apply",
+    "description": "Multi-account: map each Qoder account to a PKU campus account. Periodically reads each account's remaining credits (base+addon+org total); when below the threshold, signs in to wsyy.pku.edu.cn via IAAA SSO (password auto-renewal) and submits the Qoder quota application (app 575, +2000 credits/month). Stops applying once total usage exceeds the cap (default 41000). The Qoder额度 settings page manages mappings, threshold, usage cap and the auto-submit switch (on by default). Runs purely in the background with no model-facing tools. Passwords live in the credential store, never in config.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,20 @@
+# Qoder quota auto-apply (multi-account): watch each mapped Qoder account's total
+# remaining credits and submit the PKU wsyy "Qoder额度申请" (app 575) when low.
+# Settings page "Qoder额度" manages the account mappings and switches.
+- insert:
+    - id: qoder-quota-autoapply
+      name: '@local/qoder-quota-autoapply'
+      config:
+        enabled: true
+        autoSubmit: true
+        threshold: 1000
+        maxTotalUsage: 41000
+        checkIntervalMinutes: 10
+        fastCheckIntervalMinutes: 3
+        fastThreshold: 1500
+        appId: 575
+        reason: 使用ai进行agent社会模拟从而开展调查研究
+        qoderRegion: cn
+        # Account mappings are personal: add them in the settings page after
+        # install (stored in your local profile config, never in this repo).
+        accounts: []
