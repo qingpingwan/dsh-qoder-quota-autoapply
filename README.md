@@ -17,13 +17,32 @@ A DeepSeek Harness plugin that watches Qoder credit balances and automatically s
 
 ## 安装 / Install
 
-在 DSH 插件管理里以本地目录安装本包，或：
+**直接从 GitHub 安装（推荐）/ Install straight from GitHub (recommended):**
+
+```bash
+dsh plugin --profile web add github:qingpingwan/dsh-qoder-quota-autoapply
+```
+
+把 `web` 换成你的 profile 名（如 `desktop` / `tui`）。或在 DSH Web GUI 的 **插件 / Plugins** 页以安装规格安装：
 
 ```
-plugin_manager install_bundle <this directory>
+github:qingpingwan/dsh-qoder-quota-autoapply
 ```
 
-依赖 `dsh-connect-qoder`（提供 Qoder 账号库 PAT）。校园密码存于 DSH 凭据库，不进配置。
+更新到 GitHub 最新版 / Update to the latest GitHub commit:
+
+```bash
+dsh plugin --profile web update github:qingpingwan/dsh-qoder-quota-autoapply
+```
+
+也可克隆后以本地目录安装 / Or clone and install as a local directory:
+
+```bash
+git clone https://github.com/qingpingwan/dsh-qoder-quota-autoapply.git
+dsh plugin --profile web add ./dsh-qoder-quota-autoapply
+```
+
+依赖 `dsh-connect-qoder`（提供 Qoder 账号库 PAT）。校园密码存于 DSH 凭据库，不进配置。安装后在设置页「Qoder额度」添加账户映射（仓库自带配置为空 `accounts: []`，不含任何个人账号）。
 
 ## 配置 / Config
 
